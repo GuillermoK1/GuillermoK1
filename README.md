@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Guillermo
 
-<!--
-**GuillermoK1/GuillermoK1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freelance full-stack developer based in Tenerife, Spain. I build web apps, SaaS products and automations, with security and privacy built in from the first line of code.
 
-Here are some ideas to get you started:
+I run **[GK Dev Services](https://www.gkdevservices.com)**. Open to freelance projects and remote full-stack roles.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+
+- **Web apps & SaaS**: from MVP to production, with authentication, data models and a reliable deployment pipeline
+- **Websites & landing pages**: fast, accessible and search-friendly
+- **Automation & data**: Python scripts and ETL across Excel, CSV, SQL and APIs, plus scheduled reports
+- **APIs & integrations**: REST APIs, webhooks, auth and roles, SQL/NoSQL design
+- **Security & GDPR by design**: OAuth 2.0, MFA, security headers and CSP, privacy reviews before launch
+
+## Selected work
+
+| Project | What it is | Stack |
+|---|---|---|
+| [Plasmap](https://www.plasmap.es) · [case study](https://www.gkdevservices.com/work/plasmap) | Proximity search for local professionals and companies in Spain, relaunched after a security and GDPR review | Nuxt, Drizzle, Cloudflare D1, Google OAuth 2.0 |
+| [Boundless Knowledge](https://www.boundlessknowledge.net) · [case study](https://www.gkdevservices.com/work/boundless-knowledge) | News site with automated article ingestion, MVP in production | Next.js, TypeScript, PostgreSQL (Neon), Cloudflare D1 & R2 |
+| [Job Listing Filter](https://github.com/GuillermoK1/cs50x) · [demo video](https://youtu.be/XEvBH9zx7q4) | Web app and JSON API that pulls job listings and flags likely scam and ghost jobs with transparent, rule-based scoring | Python, FastAPI, async SQLAlchemy, Pydantic, pytest, GitHub Actions |
+
+## Stack
+
+- **Front end:** Nuxt, Vue, Next.js, TypeScript, Tailwind CSS
+- **Back end & data:** Node.js, FastAPI, REST APIs, SQL, PostgreSQL, SQLite, Drizzle ORM
+- **Cloud:** Cloudflare (Pages, Workers, D1, R2), Google Cloud APIs
+- **Automation:** Python, ETL, scheduled reports
+- **Security:** OAuth 2.0, MFA, CSP and security headers, GDPR
+
+## Learning
+
+- Harvard CS50x: final project [Job Listing Filter](https://github.com/GuillermoK1/job-listing-filter)
+- freeCodeCamp: Quality Assurance certification
+
+## Get in touch
+
+- Website: [gkdevservices.com](https://www.gkdevservices.com)
+- Email: [info@gkdevservices.com](mailto:info@gkdevservices.com)
+- LinkedIn: [linkedin.com/in/gkdevservices](https://www.linkedin.com/in/gkdevservices/)
+
+I work in English and Spanish.
