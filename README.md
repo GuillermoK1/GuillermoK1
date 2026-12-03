@@ -30,7 +30,7 @@ I run **[GK Dev Services](https://www.gkdevservices.com)**. Open to freelance pr
 
 ## Learning
 
-- Harvard CS50x: final project [Job Listing Filter](https://github.com/GuillermoK1/job-listing-filter)
+- Harvard CS50x: final project [Job Listing Filter](https://github.com/GuillermoK1/cs50x)
 - freeCodeCamp: Quality Assurance certification
 
 ## Get in touch
