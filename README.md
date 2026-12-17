@@ -17,7 +17,7 @@ I run **[GK Dev Services](https://www.gkdevservices.com)**. Open to freelance pr
 | Project | What it is | Stack |
 |---|---|---|
 | [Plasmap](https://www.plasmap.es) · [case study](https://www.gkdevservices.com/work/plasmap) | Proximity search for local professionals and companies in Spain, relaunched after a security and GDPR review | Nuxt, Drizzle, Cloudflare D1, Google OAuth 2.0 |
-| [Boundless Knowledge](https://www.boundlessknowledge.net) · [case study](https://www.gkdevservices.com/work/boundless-knowledge) | News site with automated article ingestion, MVP in production | Next.js, TypeScript, PostgreSQL (Neon), Cloudflare D1 & R2 |
+| [Boundless Knowledge](https://www.boundlessknowledge.net) · [case study](https://www.gkdevservices.com/work/boundless-knowledge) | Multilingual news platform (English, Spanish, Italian) built for a client, with automated article ingestion; in production and nearing public launch | Next.js, TypeScript, PostgreSQL (Neon), Cloudflare D1 & R2 |
 | [Job Listing Filter](https://github.com/GuillermoK1/cs50x) · [demo video](https://youtu.be/XEvBH9zx7q4) | Web app and JSON API that pulls job listings and flags likely scam and ghost jobs with transparent, rule-based scoring | Python, FastAPI, async SQLAlchemy, Pydantic, pytest, GitHub Actions |
 
 ## Stack
